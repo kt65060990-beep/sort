@@ -27,23 +27,17 @@ ol {
 
 li {
     grid-column: span 2;
-
     width: 100%;
     min-width: 0;
     aspect-ratio: 0.8660254;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     padding: 8%;
     margin-bottom: -28.8675%;
-
     text-align: center;
     font-size: 15px;
     color: #333;
-    word-break: break-all;
-
     clip-path: polygon(
         50% 0%,
         100% 25%,
@@ -95,7 +89,6 @@ li.beauty {
 }
 
 @media (max-width: 499px) {
-
     body {
         padding: 30px 0;
     }
@@ -114,7 +107,6 @@ li.beauty {
 }
 
 @media (min-width: 500px) and (max-width: 699px) {
-
     ol {
         grid-template-columns: repeat(12, minmax(0, 1fr));
     }
@@ -125,7 +117,6 @@ li.beauty {
 }
 
 @media (min-width: 700px) and (max-width: 899px) {
-
     ol {
         grid-template-columns: repeat(16, minmax(0, 1fr));
     }
@@ -136,7 +127,6 @@ li.beauty {
 }
 
 @media (min-width: 900px) and (max-width: 1099px) {
-
     ol {
         grid-template-columns: repeat(20, minmax(0, 1fr));
     }
@@ -147,7 +137,6 @@ li.beauty {
 }
 
 @media (min-width: 1100px) and (max-width: 1299px) {
-
     ol {
         grid-template-columns: repeat(24, minmax(0, 1fr));
     }
@@ -156,9 +145,7 @@ li.beauty {
         grid-column: 2 / span 2;
     }
 }
-
 @media (min-width: 1300px) and (max-width: 1599px) {
-
     ol {
         grid-template-columns: repeat(28, minmax(0, 1fr));
     }
@@ -167,9 +154,7 @@ li.beauty {
         grid-column: 2 / span 2;
     }
 }
-
 @media (min-width: 1600px) and (max-width: 1999px) {
-
     ol {
         grid-template-columns: repeat(36, minmax(0, 1fr));
     }
@@ -178,9 +163,7 @@ li.beauty {
         grid-column: 2 / span 2;
     }
 }
-
 @media (min-width: 2000px) {
-
     ol {
         grid-template-columns: repeat(44, minmax(0, 1fr));
     }
